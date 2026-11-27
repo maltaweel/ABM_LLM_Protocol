@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Model outputs, caches and part files (never committed: only code, rule changes and reports go here)
+outputs/
+output/
+cache/
+code/cache/
+code/output/
+runs/
+parts/
+*.csv.gz
+*.npz
+*.tif
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.log
+
+# Input data: README files and the lithology lookup table only
+data/*
+!data/README.md
+!data/lithology_STONE_classes.csv
+!data/derived/
+data/derived/*
+!data/derived/README.md
+
+# Local configurations with absolute paths
+config/local*.yaml
+*.local.yaml
